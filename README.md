@@ -30,7 +30,7 @@ An exploratory analysis of global electric vehicle (EV) sales, charging infrastr
 - Share and volume tell different stories: China is only 8th on share but first on volume.
 
 ### 4. Fastest-growing markets, 2020 to 2025
-![Fastest Growth](outputs/ev_4_fastest_growth.png)
+![Fastest Growth](outputs/ev_4_fastest_growth)
 - Largest growth multiples among markets that sold at least 1,000 EVs in 2020: **Turkiye (about 185x)**, Brazil (69x), India (53x), Mexico (24x).
 - The 1,000-car minimum avoids meaningless multiples from tiny starting markets.
 
